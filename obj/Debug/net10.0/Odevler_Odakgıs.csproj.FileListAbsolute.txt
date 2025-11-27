@@ -1,0 +1,14 @@
+/Users/selinsancak/Desktop/Odevler_Odakgıs/bin/Debug/net10.0/Odevler_Odakgıs
+/Users/selinsancak/Desktop/Odevler_Odakgıs/bin/Debug/net10.0/Odevler_Odakgıs.deps.json
+/Users/selinsancak/Desktop/Odevler_Odakgıs/bin/Debug/net10.0/Odevler_Odakgıs.runtimeconfig.json
+/Users/selinsancak/Desktop/Odevler_Odakgıs/bin/Debug/net10.0/Odevler_Odakgıs.dll
+/Users/selinsancak/Desktop/Odevler_Odakgıs/bin/Debug/net10.0/Odevler_Odakgıs.pdb
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.AssemblyInfoInputs.cache
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.AssemblyInfo.cs
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.csproj.CoreCompileInputs.cache
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.dll
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/refint/Odevler_Odakgıs.dll
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.pdb
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/Odevler_Odakgıs.genruntimeconfig.cache
+/Users/selinsancak/Desktop/Odevler_Odakgıs/obj/Debug/net10.0/ref/Odevler_Odakgıs.dll
